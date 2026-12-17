@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "twitchmod",
+  "version": "1.8.0",
+  "name": "Симулятор модератора Twitch",
+  "description": "Модерируй чат стрима прямо в Minecraft.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.twitchmod.TwitchMod"],
+    "client": ["com.example.twitchmod.client.TwitchModClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
